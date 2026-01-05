@@ -1,0 +1,10 @@
+Flask
+Flask-Login
+Flask-SQLAlchemy
+Flask-CORS
+requests
+python-dotenv
+supabase
+gotrue
+sqlalchemy-cloudflare-d1
+Werkzeug
